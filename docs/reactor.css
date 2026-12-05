@@ -1,0 +1,13 @@
+.ice-study { margin-block: 2rem; }
+.ice-panel { border: 1px solid #485b5b; border-radius: 6px; overflow: hidden; background: #192327; }
+.ice-drawing { display: block; width: 100%; }
+.ice-drawing text { fill: #d3e2d9; font: 23px system-ui, sans-serif; }
+.ice-drawing .ice-big { fill: #efb575; font-size: 58px; }
+.ice-drawing .atom-letters text { fill: #203437; text-anchor: middle; font-weight: 650; }
+.ice-drawing .reaction text { font-size: 30px; }
+.ice-notes, .ice-controls { padding: .85rem 1rem; }
+.ice-notes strong { color: #e7c89e; }
+.ice-notes p { margin: .25rem 0; color: #c1cccb; }
+.ice-notes output { color: #f0c083; font-variant-numeric: tabular-nums; }
+.ice-controls:not([hidden]) { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .6rem; border-top: 1px solid #405155; }
+.ice-controls select, .ice-controls button { border: 1px solid #657679; border-radius: 4px; background: #202e32; padding: .45rem .65rem; font: inherit; color: inherit; }

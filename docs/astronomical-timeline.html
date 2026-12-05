@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Shattered Moon Year Zero, a science-fiction space horror setting on Saturn’s shattered moon Dione."><title>Astronomical Timeline — Shattered Moon Year Zero</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dione-visuals.css"><script src="dione-visuals.js" defer></script></head><body><div class="layout"><aside><header><a class="brand" href="index.html">Shattered Moon Year Zero</a></header><nav aria-label="Sections"><a href="index.html">Introduction</a><a href="concept-art.html">Concept Art</a><a href="human-timeline.html">Timeline</a><a href="astronomical-timeline.html" aria-current="page">Astronomical Timeline</a><a href="maps.html">Maps</a><a href="locations.html">Locations</a><a href="society.html">Society</a><a href="technology-and-science.html">Technology and Science</a><a href="stories.html">Stories</a></nav></aside><main><h1>Astronomical Timeline</h1><div class="rule"></div>
+<h2>Dione and Its Debris</h2>
+<p>Before its breakup, Dione was about 1,123 km across and orbited Saturn every 2.7 days. Ice covered a substantial rocky interior. After the collision, fragments on slightly different Saturn orbits spread around the planet at different speeds. Some slower debris fell back onto the largest remnant, while other fragments stayed in orbit around it. The colony sits among those surviving fragments.</p>
+<p>The later battle broke the remnant apart further and scattered fresh debris across the colony’s approaches. Over the next generation, some fragments spread along their orbits around Saturn while others fell back onto the remnant, gradually making the approaches navigable again.</p>
+
+<h2>Roche limit and Hill radius</h2>
+<p><strong>Saturn’s Roche limit.</strong> For icy rubble with a bulk density of 0.9 g/cm³, the limit is about 130,000 km from Saturn’s centre. Closer in, Saturn’s tides can pull apart clumps held together by their own gravity. Dione’s orbit lay well beyond that limit, about 377,400 km from Saturn’s centre. <a href="https://en.wikipedia.org/wiki/Roche_limit">Roche limit on Wikipedia</a></p>
+<p><strong>Dione’s Hill radius.</strong> Before the first breakup, this was about 3,300 km from Dione’s centre. It marks the rough outer boundary within which debris can stay in orbit around Dione despite Saturn’s tides. The largest remnant has less mass, so its Hill sphere is smaller. <a href="https://en.wikipedia.org/wiki/Hill_sphere">Hill sphere on Wikipedia</a></p>
+
+<section class="orbit-visuals" aria-label="Dione visualisations">
+  <h2>How the debris spread</h2>
+  <figure class="orbit-panel" data-orbit-demo>
+    <canvas width="720" height="400" role="img" aria-label="Saturn from above. Debris released near Dione spreads along different Saturn orbits while nearby fragments remain bound inside the remnant’s Hill sphere, shown enlarged."></canvas>
+    <figcaption>
+      <ul class="orbit-key" aria-label="Key">
+        <li><i class="key-track" aria-hidden="true"></i>Dione’s orbit</li>
+        <li><i class="key-debris" aria-hidden="true"></i>Debris orbiting Saturn</li>
+        <li><i class="key-bound" aria-hidden="true"></i>Debris bound to Dione’s remnant</li>
+      </ul>
+      <div class="orbit-controls" hidden>
+        <button type="button" data-play aria-label="Play orbital animation">Play</button>
+        <label>Time since release <input type="range" min="0" max="1000" value="0"></label>
+      </div>
+      <p class="orbit-note">The view moves with Dione’s remnant. Fragments in tighter orbits pull ahead while those farther out lag behind. The small oval shows the remnant’s Hill sphere, enlarged for clarity. Distances and time are compressed.</p>
+    </figcaption>
+  </figure>
+
+  <h2>Dione’s two breakups</h2>
+  <figure class="orbit-panel" data-breakup-demo>
+    <canvas width="720" height="350" role="img" aria-label="Close-up sequence of Dione intact, after the mining collision, and after the later battle fractures the remnant again."></canvas>
+    <figcaption>
+      <div class="orbit-controls breakup-controls" hidden>
+        <button type="button" data-play aria-label="Play breakup sequence">Play</button>
+        <div class="breakup-stages" role="group" aria-label="Choose a stage">
+          <button type="button" data-stage="0" aria-pressed="true">Intact</button>
+          <button type="button" data-stage="1" aria-pressed="false">First breakup</button>
+          <button type="button" data-stage="2" aria-pressed="false">Second breakup</button>
+        </div>
+      </div>
+      <p class="breakup-detail" data-detail>Before mining, Dione’s ice covered a rocky interior.</p>
+    </figcaption>
+  </figure>
+</section>
+</main></div></body></html>

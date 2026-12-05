@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Shattered Moon Year Zero, a science-fiction space horror setting on Saturn’s shattered moon Dione."><title>Technology and Science — Shattered Moon Year Zero</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="engine.css"><script defer src="engine.js"></script><link rel="stylesheet" href="reactor.css"><script defer src="reactor.js"></script></head><body><div class="layout"><aside><header><a class="brand" href="index.html">Shattered Moon Year Zero</a></header><nav aria-label="Sections"><a href="index.html">Introduction</a><a href="concept-art.html">Concept Art</a><a href="human-timeline.html">Timeline</a><a href="astronomical-timeline.html">Astronomical Timeline</a><a href="maps.html">Maps</a><a href="locations.html">Locations</a><a href="society.html">Society</a><a href="technology-and-science.html" aria-current="page">Technology and Science</a><a href="stories.html">Stories</a></nav></aside><main><h1>Technology and Science</h1><div class="rule"></div>
+<article class="engine" id="fusion-reactor">
+<h2>Dione’s deuterium reactor</h2>
+<p>One reactor supplies the Bright Side and the Dark Side with a combined <strong>1 GW of electricity</strong>. The Overseer built it and its fuel plant when the colony was founded. Its robots still run both installations. The reactor kept supplying power through the Blackout. Nobody knows why. Since the battle, the site has been difficult to reach. No human controls the reactor or understands its machinery well enough to operate it.</p>
+<p>The fuel plant melts local ice. A small fraction of its water molecules contain deuterium, a hydrogen isotope with a neutron in its nucleus. The plant concentrates this heavy hydrogen by isotope separation, then uses electrolysis to release it as gas. Inside the reactor, deuterium nuclei fuse in a hot plasma. A pair typically forms either helium-3 and a neutron or tritium and a proton. The escaping particles carry energy that the plant collects as heat and converts to electricity.</p>
+<p><strong>A tonne of water ice yields about 490 MWh of electricity</strong>, enough to supply both sides for just under half an hour. This estimate assumes the mined ice contains 250 deuterium atoms per million ordinary hydrogen atoms, or about 56 g per tonne. With 90% of that fuel recovered and burned, primary D–D fusion releases about 1,220 MWh of heat. At 40% net conversion after the plant’s own power use, the colony consumes the fuel from roughly 49 tonnes of ice per day.</p>
+<section class="ice-study" aria-labelledby="ice-title">
+<h3 id="ice-title">One tonne of ice</h3>
+<div class="ice-panel">
+<svg class="ice-drawing" viewBox="0 0 640 290" role="img" aria-labelledby="ice-scene-title">
+<title id="ice-scene-title">Ice entering the fuel plant</title>
+<defs>
+  <linearGradient id="ice-metal" x2="0.8" y2="1"><stop stop-color="#647677"/><stop offset=".45" stop-color="#34484a"/><stop offset="1" stop-color="#202e32"/></linearGradient>
+  <linearGradient id="ice-glass" x2=".7" y2="1"><stop stop-color="#d4f1ef"/><stop offset="1" stop-color="#639698"/></linearGradient>
+  <pattern id="ice-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#799998" stroke-opacity=".13"/></pattern>
+  <g id="ice-block"><path d="m0 0 12-33 42-9 24 22-10 27-43 5Z" fill="url(#ice-glass)"/><path d="m12-33 13 45 12-32 17-22M37-20l41 0" fill="none" stroke="#527c80"/></g>
+</defs>
+<rect width="640" height="290" fill="#152125"/><rect width="640" height="290" fill="url(#ice-grid)"/>
+<g data-ice-scene>
+  <path d="M0 197h302l22 16H0" fill="#475659"/><path d="M0 201h305" stroke="#bed2cf" stroke-dasharray="6 8"/>
+  <g id="ice-load"><use href="#ice-block" x="48" y="184"/><use href="#ice-block" x="144" y="181"/></g>
+  <path d="M297 117h142l-18 83-34 28h-40l-32-31Z" fill="url(#ice-metal)" stroke="#a2b3ad" stroke-width="2"/>
+  <path d="M312 131h110l-10 51h-90Z" fill="#233a3e"/><path d="M319 162q18-6 34 0t35 0t29 0l-5 20h-90Z" fill="#73acaf"/>
+  <path d="M366 228v15h111v-54h117" fill="none" stroke="#7ea7a4" stroke-width="7"/>
+  <text x="50" y="79">Ice feed</text><text x="300" y="88">Melter</text><text x="463" y="161">Meltwater</text>
+</g>
+<g data-ice-scene style="display:none">
+  <circle cx="187" cy="145" r="95" fill="#203638" stroke="#80aaa5" stroke-dasharray="2 6"/>
+  <g id="ice-molecule">
+    <path d="m130 161 56-46 60 43" fill="none" stroke="#b7c8bd" stroke-width="9"/>
+    <circle cx="186" cy="115" r="32" fill="#abcac5"/><circle cx="130" cy="161" r="20" fill="#e3e7d8"/><circle cx="246" cy="158" r="21" fill="#efb575"/>
+    <g class="atom-letters"><text x="186" y="123">O</text><text x="130" y="169">H</text><text x="246" y="166">D</text></g>
+  </g>
+  <text x="320" y="102">One HDO molecule</text><text class="ice-big" x="319" y="168">56 g</text><text x="320" y="205">deuterium per tonne</text>
+</g>
+<g data-ice-scene style="display:none">
+  <text x="38" y="51">Two possible outcomes</text>
+  <g class="reaction"><text x="42" y="128">D + D</text><text x="257" y="128">³He + n</text><text x="440" y="128">3.27 MeV</text>
+  <text x="42" y="222">D + D</text><text x="257" y="222">T + p</text><text x="440" y="222">4.03 MeV</text></g>
+  <path d="M150 117h75m-10-7 10 7-10 7M150 211h75m-10-7 10 7-10 7" fill="none" stroke="#8eb8b2" stroke-width="2"/>
+  <circle id="ice-event" cx="153" cy="117" r="5" fill="#efb575"/>
+</g>
+<g data-ice-scene style="display:none">
+  <path d="m0 226 70-12 68 2 80-24 91 8 65-19 71 14 92-10 103 29v76H0" fill="#29373a"/>
+  <path d="M98 202v-60l30-23h93l27 23v60Z" fill="url(#ice-metal)" stroke="#b3c2b9" stroke-width="2"/>
+  <path d="m98 142 30-23h93l27 23ZM111 150h122m-108 4v41m18-41v41m18-41v41m18-41v41m18-41v41m18-41v41" fill="none" stroke="#7b918c"/>
+  <path d="M248 176h98v-72h80m-80 72v39h80" fill="none" stroke="#71918b" stroke-width="4"/>
+  <path id="ice-grid-flow" d="M248 176h98v-72h80M248 176h98v39h80" fill="none" stroke="#f1bc7d" stroke-width="4" stroke-dasharray="6 28"/>
+  <text x="439" y="111">Bright Side</text><text x="439" y="222">Dark Side</text><text x="64" y="79">Reactor exterior</text>
+</g>
+</svg>
+<div class="ice-notes"><strong id="ice-heading">Ice enters the fuel plant</strong>
+<p id="ice-caption">The robots feed a tonne of water ice into the melter. Its deuterium travels into the plant with the meltwater.</p>
+<output id="ice-meter" hidden></output></div>
+<div class="ice-controls" hidden><label>View <select id="ice-step"><option>Ice feed</option><option>Heavy hydrogen</option><option>Fusion reactions</option><option>Colony power</option></select></label><button type="button" id="ice-play">Pause</button></div>
+</div></section>
+<p><small>Science references · <a href="https://doi.org/10.3847/PSJ/adfbf5">Deuterium in Saturnian surface ice</a> · <a href="https://openstax.org/books/college-physics/pages/32-5-fusion">D–D reactions and their energies</a></small></p>
+</article>
+<article class="engine" id="thorium-reactors">
+<h2>Shipboard thorium reactors</h2>
+<p>The thorium reactor aboard USS <i>Almeida</i> survived the crash. It now powers the hydroponic farm and hydrogen production alongside the colony’s everyday electrical needs.</p>
+<p>A second thorium reactor is aboard another military ship. The ship remains fully operational.</p>
+</article>
+<article class="engine">
+<h2>Dione Common No. 1</h2>
+<p>The Overseer first mass-produced the Commoner for Dione during the age of abundance. It burns hydrogen with separately supplied oxygen. The colony can make both gases by splitting water from the moon’s ice. A single output shaft lets the same engine turn a pump, a winch or a generator.</p>
+<div class="models">
+<figure><a href="commoner.webp"><img src="commoner.webp" alt="Factory Commoner with a bare aluminium flywheel cover and red stop paddle"></a><figcaption><strong>The Commoner</strong>Overseer factory production</figcaption></figure>
+<figure><a href="ijsvogel.webp"><img src="ijsvogel.webp" alt="Hand-built IJsvogel with a worn kingfisher-blue cover in a workshop"></a><figcaption><strong>IJsvogel · “IJsje”</strong>Bright Side workshop production</figcaption></figure>
+</div>
+<p>In the Dark Age, Bright Side workshops built the IJsvogel by hand from the Overseer’s design. Its four mounting feet and pipe connections match the original. The blue flywheel cover identifies the workshop variant.</p>
+<h3>Inside the engine</h3>
+<section class="cutaway" aria-label="Animated engine cross-section">
+<div class="drawing">
+<svg viewBox="0 0 480 338" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Single-cylinder engine in section</title><desc id="diagram-desc">Hydrogen and oxygen enter the head above the piston. A connecting rod turns the crank and flywheel below. A separate coolant jacket surrounds the cylinder.</desc>
+<defs><pattern id="section-lines" width="7" height="7" patternUnits="userSpaceOnUse"><rect width="7" height="7" fill="#394951"/><path d="M0 7L7 0" stroke="#718186" stroke-width="1"/></pattern></defs>
+<g fill="none" stroke="#52666d" stroke-width="6"><path d="M157 257V61Q157 39 180 39H290Q313 39 313 61V257"/></g>
+<path d="M166 201L183 177V74H281V178L302 201V297H166Z" fill="url(#section-lines)" stroke="#9aa9ab" stroke-width="2"/>
+<path d="M183 202L198 184V89H266V184L286 203V283H183Z" fill="#131d21"/>
+<path id="jacket" d="M190 105V175 M274 105V175L291 192H333" fill="none" stroke="#609fb1" stroke-width="6"/>
+<g fill="none" stroke-linecap="round" stroke-width="5">
+<path id="hydrogen" d="M58 67H185L210 88" stroke="#85cbb0"/><path id="oxygen" d="M58 98H171L186 83H199L211 93" stroke="#91bdf1"/>
+<path id="exhaust" d="M252 92L270 68H321L339 58H413" stroke="#89969b"/>
+</g>
+<rect id="charge" x="199" y="91" width="66" height="48" fill="#efb16b" opacity=".22"/>
+<circle cx="232" cy="239" r="44" fill="#26353b" stroke="#7d8d91" stroke-width="3"/>
+<g id="wheel" stroke="#869498" stroke-width="6"><path d="M232 201V277M194 239H270"/></g>
+<circle cx="232" cy="239" r="8" fill="#b9c3c4"/>
+<line id="rod" stroke="#bdc7c7" stroke-width="8" stroke-linecap="round"/>
+<circle id="pin" r="6" fill="#d6ddd9"/>
+<g id="piston"><rect x="199" y="-10" width="66" height="25" rx="3" fill="#b2bdbc"/><path d="M200 -4H264M200 1H264" stroke="#435158" stroke-width="2"/><circle r="4" cx="232" cy="7" fill="#5c6e73"/></g>
+<path d="M148 299H320" stroke="#89999d" stroke-width="8"/>
+<g class="diagram-label"><text x="16" y="61" fill="#9ad7b9">H₂ feed</text><text x="16" y="122" fill="#a5cbfa">O₂ feed</text><text x="336" y="46">Steam out</text><text x="303" y="181">Coolant</text><text x="19" y="214">Piston</text><text x="323" y="266">Flywheel</text></g>
+<g fill="none" stroke="#738389" stroke-width="1"><path id="piston-guide"/><path d="M316 260H295L267 248"/></g>
+</svg></div>
+<div class="exhibit"><label for="condition">Operating condition</label><select id="condition"></select><button id="playback" type="button">Pause</button></div>
+<div class="readout"><strong id="stage">Power stroke</strong><p id="explanation">Expanding steam drives the piston down and turns the shaft.</p></div>
+</section>
+<p>The steel cylinder has a replaceable liner. A stainless guard protects the head, and the bolted aluminium crankcase opens for repairs. The proposed engine measures 55 × 32 × 38 cm and targets 5 kW of shaft power at 1,500 rpm.</p>
+<a class="plate-link" href="engine-plate.webp">View the annotated technical drawing</a>
+</article>
+</main></div></body></html>
