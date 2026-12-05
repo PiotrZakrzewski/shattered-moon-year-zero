@@ -13,7 +13,7 @@
   flex-direction: column;
   justify-content: end;
   background: linear-gradient(90deg, #080e18e8, #080e1800 74%),
-    url('dione-derelicts.webp') center 40% / cover;
+    url('dione-derelicts-linocut.webp') center 40% / cover;
   border: 1px solid var(--rule);
 }
 .datum {
