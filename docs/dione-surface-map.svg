@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="624" viewBox="0 0 900 624" role="img" aria-labelledby="title desc">
+<title id="title">Dione after the Second Shattering — proposed surface map</title>
+<desc id="desc">The Bright Side view shows the Almeida on the lip of an impact scar, the farm and prison on surviving building ground, the Tip beside disused pits and the fusion reactor across a fracture. The Dark Side view marks only the general area of the Charter Colony. Views are schematic and not to scale.</desc>
+<defs>
+  <pattern id="gouge" width="39" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
+    <path d="M1 6l12 -1 -4 2z M18 14l17 -2 -5 3z M-4 23l12 -2 -4 2z M29 26l8 -1 -3 2z" fill="#e8d6ac"/>
+  </pattern>
+  <pattern id="dust" width="43" height="34" patternUnits="userSpaceOnUse">
+    <path d="M6 4l4 1 -3 1z M24 18l6 -2 -4 3z M39 30l2 -1 -1 2z" fill="#171914"/>
+  </pattern>
+  <pattern id="pits" width="17" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)">
+    <path d="M0 3h12l-4 2H0z" fill="#191a16"/>
+  </pattern>
+  <clipPath id="bright"><path d="M25 121h586v373H25z"/></clipPath>
+  <clipPath id="dark"><path d="M628 121h247v373H628z"/></clipPath>
+  <g id="farm-bed"><path d="M0 0l38 -11 8 7 -39 12z" fill="#191a16"/><path d="M8 1l26 -7 -2 2 -23 7z" fill="#e8d6ac"/></g>
+  <g id="marker"><circle r="13" fill="#171914" stroke="#efdfb9" stroke-width="2"/></g>
+  <style>
+    .folio {font: bold 13px 'Courier New',monospace;letter-spacing:1.6px}
+    .heading {font: bold 38px Georgia,serif}
+    .side {font: bold 20px Georgia,serif}
+    .tag {font: bold 14px Arial,sans-serif;paint-order:stroke;stroke:#e8d6ac;stroke-width:5px;stroke-linejoin:round}
+    .minor {font: italic 14px Georgia,serif;paint-order:stroke;stroke:#e8d6ac;stroke-width:4px;stroke-linejoin:round}
+    .digit {font:bold 14px 'Courier New',monospace;fill:#efdfb9;text-anchor:middle}
+    .key {font:14px Arial,sans-serif}
+  </style>
+</defs>
+<path fill="#e8d6ac" d="M0 0h900v624H0z"/>
+<g fill="#191a16">
+  <text class="folio" x="25" y="28">DIONE   /   PROPOSED SURFACE MAP</text>
+  <text class="heading" x="24" y="72">After the Second Shattering</text>
+  <path d="M25 84h850v2H25z"/>
+  <text class="side" x="25" y="111">Bright Side</text><text class="side" x="628" y="111">Dark Side</text>
+</g>
+<g clip-path="url(#bright)">
+  <path fill="#292a23" d="M25 121h586v373H25z"/>
+  <path fill="url(#gouge)" d="M25 121h586v373H25z"/>
+  <!-- The surviving shelf, worked ice, and two faces of the intervening fracture. -->
+  <path fill="#e8d6ac" d="M12 173l82 -28 40 4 41 -17 79 4 38 26 47 -9 36 27 52 -2 22 17 -31 36 29 18 -24 42 13 34 -28 24 11 28 -46 37 -30 11 -27 36 -53 -2 -36 21 -49 -12 -39 25 -40 -24 -54 -1 -44 -33 -52 8z"/>
+  <path fill="url(#dust)" opacity=".55" d="M30 178l110 -28 133 1 124 48 29 65 -26 76 -71 91 -131 36 -150 -45z"/>
+  <path fill="#e8d6ac" d="M646 138l-55 18 -36 -8 -27 13 -25 -4 -36 28 -3 24 -19 20 24 15 -31 41 16 26 -20 36 16 17 -14 42 14 29 56 7 28 -28 67 -8z"/>
+  <path fill="#308096" d="M451 166l-29 46 7 11 -20 25 15 13 -18 27 11 31 -20 13 7 15 -27 44 14 -14 23 -34 -6 -11 18 -13 -10 -32 18 -26 -13 -14 17 -22 -7 -13z"/>
+  <path fill="#171914" d="M20 249l36 19 -12 -33 27 39 44 18 -17 -31 31 37 36 17 -18 -33 33 37 27 9 -15 5 31 22 -41 -14 -26 22 15 -27 -36 -9 -41 21 25 -25 -52 -12 -45 15 28 -19 -44 -7z"/>
+  <path fill="url(#gouge)" d="M25 258l51 26 88 34 40 14 -19 3 -77 -25 -83 -16z"/>
+  <path fill="#308096" d="M46 289l77 20 58 22 -54 -16z"/>
+  <!-- Stepped excavations are rendered as open pits rather than surface buildings. -->
+  <g transform="translate(220 184) rotate(-13)" fill="none" stroke="#22241f" stroke-linejoin="bevel">
+    <path stroke-width="3" d="M-26 -21l59 -3 19 10 -3 29 -21 12 -51 -1 -17 -13 1 -23z M-19 -14l48 -3 14 8 -2 20 -17 9 -42 -1 -13 -9v-15z"/>
+    <path fill="url(#pits)" d="M-14 -7l38 -3 9 5 -1 12 -13 6 -33 -1 -9 -6v-8z"/>
+  </g>
+  <g transform="translate(313 212) rotate(15)" fill="none" stroke="#20211b" stroke-width="2.5">
+    <path d="M-30 -17l45 -4 20 12 -4 20 -22 8 -35 -4 -12 -15z M-21 -10l33 -4 15 8 -3 12 -15 6 -27 -2 -9 -9z"/>
+    <path d="M-12 -4l23 -3 7 4 -2 5 -11 4 -16 -2z" fill="#191a16"/>
+  </g>
+  <g transform="translate(101 188)" fill="#191a16">
+    <path d="M-39 -2l26 -18 40 -2 13 14 -14 21 -56 6z"/><path d="M-30 0l19 -13 31 -3 11 9 -11 14 -42 6z" fill="#e8d6ac"/>
+    <path d="M-22 0l11 -2 4 -7 15 2 -2 5 12 -1 4 7 -44 6z"/>
+  </g>
+  <!-- Hull, hydroponic beds, prison perimeter and fusion buildings. -->
+  <g transform="translate(209 335) rotate(24)">
+    <path fill="#171914" d="M-47 -5l12 -9 11 4 35 -1 22 3 19 9 -23 8 -58 2 -17 -7 12 -2z"/>
+    <path fill="#e8d6ac" d="M-28 -7l49 2 15 5 -57 -3z M-24 5l39 -2 -4 3z"/>
+  </g>
+  <g transform="translate(264 409)"><use href="#farm-bed"/><use href="#farm-bed" y="11"/><use href="#farm-bed" y="22"/><use href="#farm-bed" x="49" y="-13"/><use href="#farm-bed" x="49" y="-2"/></g>
+  <g transform="translate(356 313) rotate(-14)" fill="#191a16">
+    <path fill="none" stroke="#191a16" stroke-width="3" d="M-23 -17h40l7 8v26h-48z"/><path d="M-17 -11h29v6H-8v14h-9z M0 1h16v6H0z"/>
+  </g>
+  <g transform="translate(530 226)" fill="#191a16">
+    <path d="M-30 12l18 -9 24 2 16 -9 18 5 -15 15 -33 7z"/><ellipse cx="-5" cy="0" rx="19" ry="12"/><ellipse cx="-5" cy="-2" rx="10" ry="5" fill="#e8d6ac"/>
+    <path d="M15 -7l6 -5 8 2v13l-9 5 -6 -3z M32 -12l5 -3 6 1 -1 12 -10 3z"/>
+  </g>
+  <g fill="#171914">
+    <path d="M92 235l8 3 -5 5 -9 -3z" fill="#171914"/><text class="minor" x="53" y="258">Old water depot</text>
+    <text class="minor" x="177" y="247">Active robot excavations</text>
+    <text class="minor" x="55" y="325" transform="rotate(15 55 325)">Impact scar</text>
+    <path d="M410 351l40 15h18" fill="none" stroke="#171914" stroke-width="1.5"/><text class="minor" x="472" y="371">Fracture</text>
+    <text class="tag" x="80" y="223">The Tip</text>
+    <text class="tag" x="174" y="373">USS Almeida</text>
+    <text class="tag" x="242" y="457">Vertical farm</text>
+    <text class="tag" x="305" y="357">Prison complex</text>
+    <text class="tag" x="486" y="266">Fusion complex</text>
+  </g>
+  <g class="digit">
+    <g transform="translate(183 336)"><use href="#marker"/><text y="5">1</text></g>
+    <g transform="translate(254 424)"><use href="#marker"/><text y="5">2</text></g>
+    <g transform="translate(70 191)"><use href="#marker"/><text y="5">3</text></g>
+    <g transform="translate(328 314)"><use href="#marker"/><text y="5">4</text></g>
+    <g transform="translate(494 226)"><use href="#marker"/><text y="5">5</text></g>
+  </g>
+</g>
+<g clip-path="url(#dark)">
+  <path fill="#191a16" d="M628 121h247v373H628z"/>
+  <path fill="#e8d6ac" d="M596 160l64 22 47 -12 32 19 42 -35 20 8 -19 24 -33 15 -28 26 -42 -3 -20 24 -34 5z M625 484l48 -55 31 -9 31 -31 48 -22 34 -38 30 -9 43 -48 24 22 -48 49 -38 7 -20 34 -30 11 -28 36 -62 20 -30 39z"/>
+  <path fill="url(#gouge)" opacity=".75" d="M628 121h247v373H628z"/>
+  <path fill="#308096" d="M625 255l43 -17 13 -21 33 4 43 -38 -39 47 -35 -5 -11 19z M715 425l51 -28 28 -34 33 -21 19 -23 -12 29 -35 21 -26 35z"/>
+  <ellipse cx="755" cy="300" rx="86" ry="60" transform="rotate(-17 755 300)" fill="#191a16" fill-opacity=".92" stroke="#e8d6ac" stroke-width="2" stroke-dasharray="4 6"/>
+  <g class="digit" transform="translate(754 276)"><use href="#marker"/><text y="5">6</text></g>
+  <g fill="#efdfb9" text-anchor="middle"><text x="754" y="307" font-family="Georgia,serif" font-size="18">Charter Colony</text><text x="754" y="328" font-family="Arial,sans-serif" font-size="13">Location uncertain</text></g>
+</g>
+<g fill="none" stroke="#191a16" stroke-width="2"><path d="M25 121h586v373H25z M628 121h247v373H628z"/></g>
+<g fill="#191a16">
+  <text class="folio" x="25" y="524">TERRAIN KEY</text>
+  <path d="M25 538h850v1H25z"/>
+  <path fill="url(#dust)" stroke="#191a16" d="M25 553h35v20H25z"/><text class="key" x="70" y="568">Stable ground</text>
+  <path d="M213 553h35v20h-35z"/><path fill="url(#gouge)" d="M213 553h35v20h-35z"/><text class="key" x="258" y="568">Unstable ground</text>
+  <path fill="none" stroke="#191a16" stroke-width="2" d="M433 554l26 -2 6 5 -4 14 -27 1 -5 -8z M438 558l18 -2 4 3 -3 8 -19 1 -4 -6z"/><text class="key" x="475" y="568">Excavation</text>
+  <path fill="#308096" d="M633 571l12 -12 8 1 18 -13 -15 18 -10 -1z"/><text class="key" x="680" y="568">Exposed ice face</text>
+  <text class="minor" x="25" y="605">Approximate positions. Views drawn at independent scales.</text>
+</g>
+</svg>
