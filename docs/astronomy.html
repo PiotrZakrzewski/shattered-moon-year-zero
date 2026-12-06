@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A field guide to the debris around shattered Dione. Follow three fragments in orbit and see how ships reach the settlements inside the rubble.">
+  <title>Astronomy — Shattered Moon Year Zero</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dione-visuals.css">
+  <link rel="stylesheet" href="astronomy.css">
+  <script defer src="dione-visuals.js"></script>
+  <script defer src="debris-flight.js"></script>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <header><a class="brand" href="index.html">Shattered Moon Year Zero</a></header>
+    <nav aria-label="Sections">
+      <a href="index.html">Introduction</a><a href="concept-art.html">Concept Art</a>
+      <a href="human-timeline.html">Timeline</a><a href="astronomy.html" aria-current="page">Astronomy</a>
+      <a href="maps.html">Maps</a><a href="locations.html">Locations</a><a href="society.html">Society</a>
+      <a href="technology-and-science.html">Technology and Science</a><a href="stories.html">Stories</a>
+    </nav>
+  </aside>
+  <main class="astronomy">
+    <article>
+      <span class="section-name">Astronomy</span>
+      <h1>Dione’s debris sphere</h1>
+      <p class="lead">From a station in low orbit, a tug can reach a drifting wreck and return to dock. A freighter coming from Saturn faces a harder journey. Between it and the same dock lie streams of ice and metal moving in different directions.</p>
+      <figure class="opening-print">
+        <img src="dione-low-orbit.webp" width="1500" height="750" fetchpriority="high" alt="A tethered worker and a service tug beside an orbital station. Beyond them, separate streams of ice and wreckage cross the sky above Dione’s fractured surface.">
+        <figcaption>Low orbit after the second shattering. A ship following its neighbours around Dione can approach them slowly, even when all are travelling hundreds of metres per second.</figcaption>
+      </figure>
+
+      <section>
+        <h2>The way in</h2>
+        <p>Think of a handful of hoops tipped at different angles around a ball. Each hoop traces a family of orbits. Together the fragments can pass over the poles and the equator, yet leave large stretches of empty sky. This is the shape the colonists call the rubble sphere.</p>
+        <div class="approach">
+          <svg class="route-map" viewBox="0 0 270 250" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">The two gateways and the crossing streams</title>
+            <desc id="map-desc">An oblique diagram of inclined debris orbits around the largest remnant. The Outer Gateway sits at their outer edge. The Inner Gateway circles close to Dione, inside the main streams. Distances are schematic.</desc>
+            <g fill="none" stroke="currentColor">
+              <ellipse cx="136" cy="127" rx="113" ry="65" transform="rotate(-32 136 127)" stroke-dasharray="6 4 2 6" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="109" ry="64" transform="rotate(58 136 127)" stroke-dasharray="5 6 2 4" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="103" ry="70" transform="rotate(11 136 127)" stroke-dasharray="4 7" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="49" ry="36" transform="rotate(-18 136 127)" stroke-width="1"/>
+            </g>
+            <path fill="currentColor" d="M111 128l4-16 12-10 15-2 12 6-4 6 9 2 4 12-7 14-12 9-16-2-10-6z"/>
+            <path fill="#f3dfb9" d="m125 112 16-8-7 8-12 8 7-10zm-9 16 11-9-5 9-5 6zm23 10 14-12-5 8-9 7z"/>
+            <g fill="#09667c" stroke="#f3dfb9" stroke-width="2.5">
+              <rect x="218" y="52" width="10" height="10" transform="rotate(45 223 57)"/>
+              <rect x="93" y="145" width="10" height="10" transform="rotate(45 98 150)"/>
+            </g>
+            <g fill="none" stroke="#09667c" stroke-width="1.5"><path d="M224 53l10-17v-6"/><path d="M94 154l-53 53v8"/></g>
+            <g font-family="system-ui,sans-serif" font-weight="650" font-size="12" fill="#141819"><text x="252" y="24" text-anchor="end">Outer Gateway</text><text x="13" y="233">Inner Gateway</text></g>
+          </svg>
+          <div class="route-copy">
+            <h3>Outer Gateway</h3><p>Incoming freighters unload at the edge of the debris. The <i>Icebreaker</i> takes their cargo across.</p>
+            <h3>The crossing</h3><p>A gap moves with its stream. A pilot needs a course <em>and</em> a departure time to pass through successive gaps.</p>
+            <h3>Inner Gateway</h3><p>Local ships can use orbits closer to Dione than the lowest sweep of the main streams. Wrecks already on those orbits can remain within reach.</p>
+          </div>
+        </div>
+        <p class="small-note">The orbital map shows the arrangement in the setting. Stream widths and gateway positions are schematic. <a href="locations.html">Visit the gateways</a></p>
+      </section>
+
+      <section id="fragment-paths">
+        <h2>One height, three different fates</h2>
+        <p>Let go of a bolt outside a moving ship and it keeps the ship’s sideways speed. Gravity bends its path towards Dione. At the right speed, the surface curves away beneath the bolt just as fast as the bolt falls. That is a circular orbit.</p>
+        <p>For this example, picture a round remnant <strong>475 km in radius</strong>, with roughly the density of intact Dione. Its surface pull is <strong>2% of Earth’s</strong>. Release three fragments sideways, each 100 km above the surface.</p>
+        <figure class="flight-plate" data-flight>
+          <div class="flight-panels">
+            <div class="flight-case">
+              <svg viewBox="0 0 202 160" aria-hidden="true">
+                <circle cx="82" cy="91" r="48.74" fill="#20201e"/>
+                <path fill="#f3dfb9" d="m43 74 9-14 17-11-8 9-10 6zm10-2 15-13-7 10-11 9zm-14 17 10-13-4 9-6 10zm26-28 15-12-5 7-10 8zm-6 20 7-8-4 8-7 6z"/>
+                <path data-track fill="none" stroke="#14667b" stroke-width="2.1" d="M82.00,32.00 82.66,32.01 83.32,32.04 83.98,32.08 84.64,32.14 85.30,32.22 85.95,32.32 86.61,32.43 87.26,32.56 87.90,32.71 88.54,32.87 89.18,33.05 89.82,33.25 90.45,33.46 91.07,33.69 91.69,33.94 92.30,34.20 92.91,34.48 93.51,34.77 94.10,35.07 94.68,35.39 95.26,35.73 95.83,36.07 96.39,36.43 96.95,36.81 97.49,37.19 98.03,37.59 98.55,38.00 99.07,38.42 99.58,38.85 100.08,39.29 100.57,39.74 101.05,40.21 101.52,40.68 101.98,41.16 102.43,41.65 102.87,42.14 103.30,42.65 103.71,43.16 104.12,43.68 104.52,44.20 104.91,44.73 105.28,45.27 105.65,45.81 106.00,46.36 106.35,46.91 106.68,47.46 107.01,48.02 107.32,48.59 107.62,49.15 107.92,49.72"/>
+                <circle cx="82" cy="32" r="3.3" fill="#f3dfb9" stroke="#14667b" stroke-width="1.6"/>
+                <path data-fragment d="M0 -5.8l5.8 5-4 5-6.5-2z" fill="#121918" stroke="#f3dfb9" stroke-width="1.2" transform="translate(82 32)"/>
+              </svg>
+              <h3>Fall back</h3><span class="speed">180 m/s</span><p>The arc cuts the surface. The fragment strikes Dione on its first pass.</p>
+            </div>
+            <div class="flight-case">
+              <svg viewBox="0 0 202 160" aria-hidden="true">
+                <circle cx="82" cy="91" r="48.74" fill="#20201e"/>
+                <path fill="#f3dfb9" d="m43 74 9-14 17-11-8 9-10 6zm10-2 15-13-7 10-11 9zm-14 17 10-13-4 9-6 10zm26-28 15-12-5 7-10 8zm-6 20 7-8-4 8-7 6z"/>
+                <path data-track fill="none" stroke="#14667b" stroke-width="2.1" d="M82.00,32.00 89.39,32.47 96.67,33.85 103.72,36.14 110.42,39.30 116.68,43.27 122.39,47.99 127.46,53.39 131.82,59.39 135.38,65.88 138.11,72.77 139.95,79.94 140.88,87.30 140.88,94.70 139.95,102.06 138.11,109.23 135.38,116.12 131.82,122.61 127.46,128.61 122.39,134.01 116.68,138.73 110.42,142.70 103.72,145.86 96.67,148.15 89.39,149.53 82.00,150.00 74.61,149.53 67.33,148.15 60.28,145.86 53.58,142.70 47.32,138.73 41.61,134.01 36.54,128.61 32.18,122.61 28.62,116.12 25.89,109.23 24.05,102.06 23.12,94.70 23.12,87.30 24.05,79.94 25.89,72.77 28.62,65.88 32.18,59.39 36.54,53.39 41.61,47.99 47.32,43.27 53.58,39.30 60.28,36.14 67.33,33.85 74.61,32.47 82.00,32.00"/>
+                <circle cx="82" cy="32" r="3.3" fill="#f3dfb9" stroke="#14667b" stroke-width="1.6"/>
+                <path data-fragment d="M0 -5.8l5.8 5-4 5-6.5-2z" fill="#121918" stroke="#f3dfb9" stroke-width="1.2" transform="translate(82 32)"/>
+              </svg>
+              <h3>Circle Dione</h3><span class="speed">277 m/s</span><p>The fragment falls around the moon. A derelict can follow this path for orbit after orbit.</p>
+            </div>
+            <div class="flight-case">
+              <svg viewBox="0 0 202 160" aria-hidden="true">
+                <circle cx="82" cy="91" r="48.74" fill="#20201e"/>
+                <path fill="#f3dfb9" d="m43 74 9-14 17-11-8 9-10 6zm10-2 15-13-7 10-11 9zm-14 17 10-13-4 9-6 10zm26-28 15-12-5 7-10 8zm-6 20 7-8-4 8-7 6z"/>
+                <path data-track fill="none" stroke="#14667b" stroke-width="2.1" d="M82.00,32.00 83.63,32.01 85.27,32.03 86.90,32.08 88.54,32.14 90.19,32.22 91.83,32.31 93.49,32.42 95.15,32.56 96.83,32.71 98.51,32.87 100.20,33.06 101.91,33.27 103.63,33.49 105.36,33.74 107.11,34.01 108.88,34.30 110.67,34.61 112.48,34.95 114.32,35.30 116.17,35.69 118.06,36.10 119.97,36.53 121.91,37.00 123.88,37.49 125.89,38.01 127.94,38.57 130.02,39.15 132.15,39.78 134.32,40.44 136.54,41.13 138.81,41.87 141.14,42.66 143.52,43.48 145.97,44.36 148.48,45.29 151.07,46.28 153.73,47.32 156.48,48.42 159.32,49.60 162.25,50.84 165.29,52.17 168.44,53.57 171.71,55.07 175.11,56.67 178.65,58.37 182.35,60.19 186.22,62.13 190.27,64.21 194.52,66.44 199.00,68.83"/>
+                <circle cx="82" cy="32" r="3.3" fill="#f3dfb9" stroke="#14667b" stroke-width="1.6"/>
+                <path data-fragment d="M0 -5.8l5.8 5-4 5-6.5-2z" fill="#121918" stroke="#f3dfb9" stroke-width="1.2" transform="translate(82 32)"/>
+              </svg>
+              <h3>Escape Dione</h3><span class="speed">450 m/s</span><p>The fragment has enough speed to leave the remnant and carry on around Saturn.</p>
+            </div>
+          </div>
+          <figcaption><span>Each fragment starts at the open circle. One loop follows each path over a different, compressed interval.</span><button type="button" data-flight-toggle hidden>Play paths</button></figcaption>
+        </figure>
+        <p>In this model a lap at 100 km takes <strong>3 hours 37 minutes</strong>. Escape speed there is about <strong>392 m/s</strong>. Surface ejecta have another difficulty. Even a high arc launched from the ground comes back to the height it started from unless something changes its course. Ships broken up in orbit gave the sphere an enduring supply of wreckage because their pieces already had sideways speed.</p>
+      </section>
+
+      <section id="collision-risk">
+        <h2>How empty can a dangerous crossing be?</h2>
+        <p>Picture a freighter ten metres wide and ten metres high, seen head-on. Over 500 km of travel relative to the rubble, its front sweeps through <strong>0.05 km³</strong> of space. The table counts ice fragments about 10 cm across and assumes they are scattered randomly along that stretch.</p>
+        <table>
+          <caption>Chance of at least one hit in a single crossing</caption>
+          <thead><tr><th scope="col">Average fragment density</th><th scope="col">Chance of a hit</th></tr></thead>
+          <tbody>
+            <tr><td>1 per 10 km³</td><td>0.5%</td></tr>
+            <tr><td>1 per km³</td><td>4.9%</td></tr>
+            <tr><td>10 per km³</td><td>39%</td></tr>
+            <tr><td>50 per km³</td><td>92%</td></tr>
+          </tbody>
+        </table>
+        <p>A 10 cm ball of solid ice weighs about half a kilogram. Meeting it head-on at 300 m/s delivers roughly 22,000 joules to the point of impact. A tug matching the fragment’s speed and direction could ease alongside the same piece of ice.</p>
+        <p>Time matters for a station. At one fragment per km³, the same exposed area facing a steady 300 m/s stream would take a hit about every nine hours on average. A sheltered orbit makes a bigger difference to its survival than getting lucky on one crossing.</p>
+      </section>
+
+      <section id="clearing">
+        <h2>What clears, and when?</h2>
+        <dl class="clearing-times">
+          <dt>Hours to days</dt><dd>Material on short arcs rains back onto the remnant. The surface colony also takes the direct impact of the <i>Almeida</i>. Stations outside the worst paths escape that blow.</dd>
+          <dt>Days to weeks</dt><dd>A compact cloud stretches into a stream because fragments on tighter orbits go round faster. At 800 km from Dione’s centre, two nearly circular tracks just 10 km apart let the inner fragment gain a full lap in about 13 days. The cloud has spread, but the fragments are still there.</dd>
+          <dt>Years to decades</dt><dd>Wrecks on orbits that clear the surface can keep circling after their systems go dark. Some collisions make fresh splinters. Others knock pieces down to Dione or scatter them into Saturn orbit. The time it takes to clear a particular approach depends on which orbits cross it.</dd>
+        </dl>
+        <p>In 2090 the second shattering cut off the surface. In 2100 the <i>Icebreaker</i> found a passage. The Inner Gateway followed in 2102. When the Blackout came in 2105, loss of power could silence a ship and leave its orbit intact. Crewed vessels still needed air, heat and repairs. By Year 21, 36 years after the battle, both working ships and derelicts could still be found in low orbit. A decade to establish a crossing fits this picture even while other approaches remain dangerous. <a href="human-timeline.html#ce-2090">The second shattering and its aftermath</a></p>
+      </section>
+
+      <section id="gravity">
+        <h2>Where Saturn takes over</h2>
+        <p>Dione and everything around it are already falling around Saturn, some 377,400 km from the planet’s centre. Saturn pulls a little harder on the near side of a debris orbit than on the far side. Far enough from Dione, that difference can draw a fragment away. It then follows its own path around Saturn.</p>
+        <p>The <strong>Hill radius</strong> gives a rough scale for this boundary. It was about 3,300 km from the centre of intact Dione and would be about 2,750 km for our smaller remnant. Even inside it, some orbits are unstable. A simple estimate puts the outer limit for nearly circular orbits travelling in Dione’s direction around Saturn at roughly 870 km <em>above the remnant’s surface</em>. The actual broken moon would be less regular.</p>
+        <p>The <strong>Roche limit</strong> answers a different question. A loose clump of ice held together by its own gravity could be pulled apart within roughly 130,000 km of Saturn’s centre, assuming a density of 0.9 g/cm³. Dione orbits far beyond that distance. Its two shatterings required impacts.</p>
+        <details class="science-note"><summary>What if the Overseer makes gravity fifteen times stronger?</summary>
+          <p>Suppose a device gives a workshop 30% of Earth’s gravity and its pull fades close to the installation. People and tools weigh more inside. Distant rubble still follows the 2% model above.</p>
+          <p>A field extending through the whole debris sphere changes the result. If it pulls everything towards the centre and weakens with distance in the same way as natural gravity, a circular orbit at 100 km needs <strong>1,074 m/s</strong> and takes <strong>56 minutes</strong>. The Hill radius grows to about 6,800 km. If that field suddenly failed in the Blackout, ships on those circular orbits would already exceed the remnant’s natural escape speed. The local-field version lets a station lose gravity on its decks and still come round on schedule.</p>
+        </details>
+      </section>
+      <details class="science-note archive"><summary>Explore Dione’s two breakups and its orbit around Saturn</summary>
+<section class="orbit-visuals" aria-label="Dione visualisations">
+  <h2>How the debris spread</h2>
+  <figure class="orbit-panel" data-orbit-demo>
+    <canvas width="720" height="400" role="img" aria-label="Saturn from above. Debris released near Dione spreads along different Saturn orbits while nearby fragments remain bound inside the remnant’s Hill sphere, shown enlarged."></canvas>
+    <figcaption>
+      <ul class="orbit-key" aria-label="Key">
+        <li><i class="key-track" aria-hidden="true"></i>Dione’s orbit</li>
+        <li><i class="key-debris" aria-hidden="true"></i>Debris orbiting Saturn</li>
+        <li><i class="key-bound" aria-hidden="true"></i>Debris bound to Dione’s remnant</li>
+      </ul>
+      <div class="orbit-controls" hidden>
+        <button type="button" data-play aria-label="Play orbital animation">Play</button>
+        <label>Time since release <input type="range" min="0" max="1000" value="0"></label>
+      </div>
+      <p class="orbit-note">The view moves with Dione’s remnant. Fragments in tighter orbits pull ahead while those farther out lag behind. The small oval shows the remnant’s Hill sphere, enlarged for clarity. Distances and time are compressed.</p>
+    </figcaption>
+  </figure>
+
+  <h2>Dione’s two breakups</h2>
+  <figure class="orbit-panel" data-breakup-demo>
+    <canvas width="720" height="350" role="img" aria-label="Close-up sequence of Dione intact, after the mining collision, and after the later battle fractures the remnant again."></canvas>
+    <figcaption>
+      <div class="orbit-controls breakup-controls" hidden>
+        <button type="button" data-play aria-label="Play breakup sequence">Play</button>
+        <div class="breakup-stages" role="group" aria-label="Choose a stage">
+          <button type="button" data-stage="0" aria-pressed="true">Intact</button>
+          <button type="button" data-stage="1" aria-pressed="false">First breakup</button>
+          <button type="button" data-stage="2" aria-pressed="false">Second breakup</button>
+        </div>
+      </div>
+      <p class="breakup-detail" data-detail>Before mining, Dione’s ice covered a rocky interior.</p>
+    </figcaption>
+  </figure>
+</section>
+      </details>
+      <section class="sources">
+        <h2>Sources and assumptions</h2>
+        <p>Measurements of intact Dione anchor the example. The remnant radius, stream arrangement and fragment densities are choices for the setting. The flight paths use a round remnant’s gravity alone. The crossing estimates assume an unshielded 100 m² target and count hits before any evasive manoeuvre.</p>
+        <ul>
+          <li><a href="https://science.nasa.gov/saturn/moons/dione/">NASA · Dione’s size, composition and orbit</a></li>
+          <li><a href="https://ssd.jpl.nasa.gov/sats/phys_par/">JPL · Measured properties of the planetary satellites</a></li>
+          <li><a href="https://doi.org/10.1111/j.1365-2966.2006.11104.x">Domingos, Winter &amp; Yokoyama · How far stable satellite orbits extend</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Hill_sphere">Hill sphere</a> · <a href="https://en.wikipedia.org/wiki/Roche_limit">Roche limit</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+</div>
+</body>
+</html>
