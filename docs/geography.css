@@ -12,3 +12,23 @@
 .references { border-top: 1px solid #343b3e; padding-top: 1rem; margin-top: 2rem; }
 .references summary { cursor: pointer; }
 .references li { margin-bottom: .5rem; }
+
+.excavation { margin: 1.8rem 0 0; overflow: hidden; border: 1px solid #49504a; background: #171c1b; border-radius: 4px; }
+.excavation h3 { margin: 1.05rem 1.2rem 0; color: #ebdcc0; font: 500 clamp(1.45rem, 3.4vw, 2rem)/1.15 Georgia, serif; }
+.excavation .pit-location { margin: .35rem 1.2rem .85rem; font-size: .85rem; color: #b7c2bf; }
+.pit-plate, .pit-trace { display: block; width: 100%; height: auto; }
+.excavation [hidden] { display: none; }
+.pit-instruments { display: flex; flex-wrap: wrap; gap: .55rem 2rem; padding: .8rem 1.2rem .2rem; }
+.pit-instruments span { display: block; color: #adb9b8; font-size: .8rem; }
+.pit-instruments strong { font: 500 clamp(1.05rem, 3vw, 1.4rem)/1.4 ui-monospace, monospace; }
+.pit-controls { display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; align-items: center; padding: .55rem 1.2rem .7rem; }
+.pit-controls label { font-size: .8rem; align-self: end; }
+.pit-controls button { border: 1px solid #77847c; border-radius: 3px; background: #1d2421; color: #e8d6ad; cursor: pointer; font: inherit; padding: .3em .65em; }
+#pit-play { grid-row: span 2; min-width: 6rem; }
+#pit-time { width: 100%; margin: 0; accent-color: #94c2ce; cursor: pointer; }
+.pit-stops { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .2rem; }
+.pit-stops button { font-size: .82rem; }
+.pit-controls :focus-visible { outline: 2px solid #a9d8e3; outline-offset: 3px; }
+.excavation figcaption { margin: .2rem 1.2rem .65rem; min-height: 3.1em; }
+.pit-model { border-top: 1px solid #3b4440; padding: .6rem 1.2rem; font-size: .84rem; color: #bdc5c2; }
+.pit-model summary { cursor: pointer; }

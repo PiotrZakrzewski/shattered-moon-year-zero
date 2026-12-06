@@ -6,7 +6,8 @@
   <meta name="description" content="Temperature, atmosphere, radiation, daylight and seasons on the largest remnant of Dione.">
   <title>Geography — Shattered Moon Year Zero</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="geography.css">
+  <link rel="stylesheet" href="geography.css?v=excavation">
+  <script defer src="excavation.js"></script>
 </head>
 <body>
 <div class="layout">
@@ -38,6 +39,73 @@
     <h2 id="daylight">When does the Sun come back?</h2>
     <p>Dione takes 2.737 Earth days to orbit Saturn. If the remnant keeps one face towards Saturn as it turns, a sunrise comes round about every <strong>65.7 hours</strong>. On level ground at the equator, that gives roughly 33 hours with the Sun above the horizon and 33 below. Bright Side and Dark Side are the colonies’ names. Both see sunrise.</p>
     <p>Near equinox, Saturn can interrupt daylight. Seen from Dione, the planet spans about 18° of sky. Crossing the middle of its shadow takes roughly <strong>3.3 hours</strong> at the present orbital distance. A crew on the Saturn-facing side could see the Sun vanish behind the planet around local noon and return the same afternoon.</p>
+    <figure class="excavation" id="excavation-at-noon">
+      <h3>The excavation at noon</h3>
+      <p class="pit-location">Equator · Saturn-facing side · Equinox</p>
+      <svg class="pit-plate" viewBox="0 0 800 353" role="img" aria-labelledby="pit-title pit-desc">
+        <title id="pit-title">East–west section through an ice excavation</title>
+        <desc id="pit-desc">The east rim shades the floor after sunrise. The Sun passes behind Saturn overhead at noon. Light returns from the west before the west wall shades the floor again. A blue probe measures the ice at the centre.</desc>
+        <defs>
+          <polygon id="pit-profile" points="0 174 42 169 73 175 103 166 144 168 163 186 199 186 228 219 257 222 286 259 306 260 327 287 397 289 465 289 495 285 519 270 541 269 571 236 596 236 629 205 648 203 670 173 701 169 733 174 768 164 800 166 800 353 0 353"/>
+          <clipPath id="pit-cut"><use href="#pit-profile"/></clipPath>
+          <pattern id="pit-strata" width="93" height="43" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+            <path fill="#92917b" d="M-3 8l33 -3 -12 3z M42 20l33 -4 -6 3z M-9 33l40 -1 -26 2z M65 38l22 -4 -10 3z"/>
+          </pattern>
+          <g id="pit-carving">
+            <use href="#pit-profile" fill="#141715"/>
+            <g clip-path="url(#pit-cut)">
+              <use href="#pit-profile" fill="none" stroke="#e8d6ad" stroke-width="16" stroke-linejoin="bevel"/>
+              <path fill="#76a5ae" d="M116 170l27 -3 28 24 28 -4 -20 11 -22 -3z M202 189l26 29 28 3 35 41 -18 -9 -27 -26 -21 3z M292 264l13 -4 24 26 35 2 -44 6z M503 286l29 -20 13 3 28 -35 24 1 -11 8 -14 -1 -26 35 -17 1z M618 220l12 -16 17 -2 23 -30 20 -1 -15 7 -20 29 -21 2z"/>
+              <path fill="url(#pit-strata)" d="M0 180h800v173H0z"/>
+              <path fill="#b9ac8e" d="M4 197l80 -12 -41 11z M44 218l78 -21 -52 17z M74 247l91 -31 -66 26z M4 286l124 -36 -74 26z M142 251l54 -17 -34 15z M152 290l81 -24 -20 9z M112 321l85 -27 -35 15z M210 318l47 -16 -18 10z M265 321l48 -14 -31 12z M349 313l43 -7 -28 7z M462 324l48 -11 -28 9z M518 315l61 -20 -29 15z M603 272l70 -31 -40 23z M652 249l85 -36 -44 26z M708 279l92 -45 -49 31z M690 302l81 -32 -37 21z M724 208l63 -18 -33 15z"/>
+              <path fill="#101310" d="M68 178l26 17 -3 20 24 13 -30 -12 4 -19z M213 212l-15 33 8 15 -2 24 -3 -24 -9 -13z M599 239l9 23 -19 22 8 -20z M358 289l11 9 -5 16 11 8 -14 -6 4 -16z"/>
+            </g>
+          </g>
+          <mask id="pit-sunlight" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="355">
+            <rect width="800" height="355" fill="white"/>
+            <path id="pit-cast" fill="black"/>
+          </mask>
+          <clipPath id="saturn-disc"><circle cx="400" cy="68" r="52"/></clipPath>
+        </defs>
+        <rect width="800" height="353" fill="#101310"/>
+        <g fill="#b6ae91" opacity=".8"><path d="M62 43h2v2h-2z M137 74h2v2h-2z M193 29h2v2h-2z M276 78h2v2h-2z M302 45h1v2h-1z M518 52h2v2h-2z M587 29h2v2h-2z M694 107h2v2h-2z M743 46h2v2h-2z M70 126h1v2h-1z M474 127h1v2h-1z"/></g>
+        <circle id="pit-sun" cx="230" cy="83" r="4" fill="#f3e0af"/>
+        <circle cx="400" cy="68" r="52" fill="#161a18" stroke="#9c947c" stroke-width="1.5"/>
+        <g clip-path="url(#saturn-disc)" fill="#2c312b">
+          <path d="M339 44q57 12 119 -1 -57 17 -119 5z M338 58q48 10 119 -1 -55 14 -119 7z M342 89q56 10 114 -5 -43 15 -114 12z"/>
+        </g>
+        <path d="M288 67l111 1 113 -1 -104 4z" fill="#a2987e"/>
+        <g fill="#c6bda5" font-family="system-ui,sans-serif" font-size="16"><text x="400" y="144" text-anchor="middle">Saturn</text></g>
+        <use href="#pit-carving" opacity=".50"/>
+        <g id="pit-lit" mask="url(#pit-sunlight)"><use href="#pit-carving"/></g>
+        <!-- A stationary cable drum, the suited observer and the contact probe. -->
+        <g stroke="#c1b69b" stroke-width="1.7" fill="#161a18">
+          <path d="M335 287l4 -8h21l5 8z"/><ellipse cx="347" cy="276" rx="8" ry="9"/>
+          <path d="M340 273l12 -4m-13 9 15 -5m-13 10 13 -6M357 279q22 15 54 9" fill="none"/>
+          <path d="M378 268l-4 3 -2 8 4 2 -1 7h3l2 -7 2 7h3l-2 -12 4 -4 -3 -2 -5 2z"/>
+          <circle cx="380" cy="265" r="4.3"/>
+        </g>
+        <g stroke="#86c1d0" stroke-width="2.7" fill="#151916"><path d="M425 281v11"/><circle cx="425" cy="287" r="4"/><path d="M430 291l19 22h15" stroke-width="1.5"/></g>
+        <text x="469" y="319" fill="#b7deea" font-size="16" font-family="system-ui,sans-serif">Ice probe</text>
+      </svg>
+      <div class="pit-instruments"><div><span>Since sunrise</span><strong id="pit-clock">11.0 h</strong></div><div><span>Floor ice · model</span><strong id="pit-temperature">≈ 85 K</strong></div></div>
+      <svg class="pit-trace" viewBox="0 0 800 89" aria-label="Modelled floor temperature over one day. The probe cools during the eclipse and warms again afterwards." role="img" hidden>
+        <rect x="36" y="6" width="364" height="51" fill="#34332c"/><rect x="200" y="6" width="37" height="51" fill="#171c1b"/>
+        <path d="M36 57h728" stroke="#66706b"/>
+        <path id="pit-curve" fill="none" stroke="#8dbdca" stroke-width="2.4"/>
+        <path id="pit-cursor" d="M0 6v51" stroke="#e8d6ad" stroke-width="1.5"/>
+        <circle id="pit-reading" r="4" fill="#e8d6ad"/>
+        <g fill="#c6cdcb" font-family="system-ui,sans-serif" font-size="16"><text x="36" y="79">Sunrise</text><text x="218" y="79" text-anchor="middle">Eclipse</text><text x="400" y="79" text-anchor="middle">Sunset</text><text x="764" y="79" text-anchor="end">Next sunrise</text></g>
+      </svg>
+      <div class="pit-controls" hidden>
+        <button id="pit-play" type="button">Play day</button>
+        <label for="pit-time">Time since sunrise</label>
+        <input id="pit-time" type="range" min="0" max="65.7" step="0.1" value="11" aria-valuetext="11 Earth hours after sunrise">
+        <div class="pit-stops" aria-label="Jump to a time"><button type="button" data-hour="0">Sunrise</button><button type="button" data-hour="16.425">Mid-eclipse</button><button type="button" data-hour="32.85">Sunset</button><button type="button" data-hour="49.275">Midnight</button></div>
+      </div>
+      <figcaption><strong id="pit-phase">Sun on the pit floor.</strong> <span id="pit-note">Direct sunlight warms the ice around the probe.</span></figcaption>
+      <details class="pit-model"><summary>About the clock and thermometer</summary><p>The clock starts at sunrise on level ground. The drawing compresses the sky above the east and west rims. The probe warms when direct sunlight clears the wall and cools towards 60 K in shadow. Its response is illustrative and assumes the same unheated ice throughout the day.</p></details>
+    </figure>
   </section>
   <section aria-labelledby="seasons">
     <h2 id="seasons">How long is winter?</h2>
