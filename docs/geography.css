@@ -1,11 +1,14 @@
 .geography { min-width: 0; }
-.geography > p { max-width: 65ch; }
-.geography figure { margin: 2rem 0 2.5rem; }
-.map-link, .map-link img { display: block; width: 100%; height: auto; }
-.geography figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3em 1em; margin-top: .65rem; color: #b6bfc1; font-size: .875rem; }
-.geography figcaption a, .sites a { text-decoration: underline; text-underline-offset: .2em; }
-.sites { counter-reset: site; margin: 0; padding: 0; list-style: none; }
-.sites li { counter-increment: site; position: relative; padding: 1.4rem 0 1.5rem 2.9rem; border-top: 1px solid #343b3e; }
-.sites li::before { content: counter(site); position: absolute; left: 0; top: 1.48rem; width: 1.75rem; line-height: 1.75rem; text-align: center; border-radius: 50%; background: #e8d7af; color: #171814; font: bold 1rem/1.75rem ui-monospace, monospace; }
-.sites h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.65rem); line-height: 1.35; font-weight: 500; }
-.sites p { margin: .55rem 0 0; max-width: 62ch; }
+.geography p { max-width: 67ch; }
+.geography section { border-top: 1px solid #343b3e; margin-top: 2rem; padding-top: 1.4rem; }
+.geography h2 { margin: 0; color: #ebdcc0; font-size: clamp(1.35rem, 3vw, 1.85rem); line-height: 1.25; font-weight: 500; }
+.geography strong { color: #e3e8e8; font-weight: 600; }
+.temperatures { display: flex; flex-wrap: wrap; gap: 1rem 2rem; border-left: 3px solid #659baa; padding: .3rem 1rem; }
+.temperatures dt { font-size: .875rem; color: #b6bfc1; }
+.temperatures dd { margin: 0; font-size: 1.4rem; }
+.temperatures dd span { margin-left: .35rem; font-size: 1rem; color: #adcbd2; }
+.geography a { text-decoration: underline; text-underline-offset: .2em; }
+.map-reference { margin-top: 2rem; }
+.references { border-top: 1px solid #343b3e; padding-top: 1rem; margin-top: 2rem; }
+.references summary { cursor: pointer; }
+.references li { margin-bottom: .5rem; }
