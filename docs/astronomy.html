@@ -61,6 +61,81 @@
           </div>
         </div>
         <p class="small-note">The orbital map shows the arrangement in the setting. Stream widths and gateway positions are schematic. <a href="locations.html">Visit the gateways</a></p>
+        <details class="science-note" id="gateway-orbits">
+          <summary>Show gateways orbits</summary>
+          <figure style="margin:1rem 0 0">
+            <svg viewBox="0 0 270 250" role="img" aria-labelledby="gateway-animation-title gateway-animation-desc" style="display:block;width:100%;max-width:38rem;height:auto;margin-inline:auto;background:#f3dfb9;color:#20201e;border-radius:2px">
+              <title id="gateway-animation-title">The changing distance between the gateways</title>
+              <desc id="gateway-animation-desc">The inner station moves faster on its small orbit. The outer station follows the outer dashed orbit. A coloured dashed line marks their projected separation, not a flight path.</desc>
+              <g fill="none" stroke="currentColor">
+              <ellipse cx="136" cy="127" rx="113" ry="65" transform="rotate(-32 136 127)" stroke-dasharray="6 4 2 6" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="109" ry="64" transform="rotate(58 136 127)" stroke-dasharray="5 6 2 4" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="103" ry="70" transform="rotate(11 136 127)" stroke-dasharray="4 7" stroke-width="2.4"/>
+              <ellipse cx="136" cy="127" rx="49" ry="36" transform="rotate(-18 136 127)" stroke-width="1"/>
+            </g>
+            <path fill="currentColor" d="M111 128l4-16 12-10 15-2 12 6-4 6 9 2 4 12-7 14-12 9-16-2-10-6z"/>
+            <path fill="#f3dfb9" d="m125 112 16-8-7 8-12 8 7-10zm-9 16 11-9-5 9-5 6zm23 10 14-12-5 8-9 7z"/>
+            
+              <line data-separation x1="223" y1="57" x2="98" y2="150" stroke="#a34c36" stroke-width="1.8" stroke-dasharray="3 3" opacity=".85"/>
+              <g data-outer transform="translate(223 57)"><rect x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" fill="#09667c" stroke="#f3dfb9" stroke-width="1.5"/><text x="0" y="-9" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#141819" stroke="#f3dfb9" stroke-width="2.5" paint-order="stroke">Outer</text></g>
+              <g data-inner transform="translate(98 150)"><rect x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" fill="#09667c" stroke="#f3dfb9" stroke-width="1.5"/><text x="0" y="13" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#141819" stroke="#f3dfb9" stroke-width="2.5" paint-order="stroke">Inner</text></g>
+            </svg>
+            <figcaption style="max-width:38rem;margin:0.75rem auto">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap"><strong>Passage window: <span data-window>—</span></strong><button type="button" data-gateway-play>Pause</button></div>
+              <div style="display:flex;align-items:center;gap:.6rem;margin:.5rem 0"><span>Near</span><meter data-distance min="0" max="1" value=".5" style="flex:1;min-width:0;height:1rem" aria-label="Relative projected separation"></meter><span>Far</span></div>
+              <p class="small-note">The Inner Gateway completes three illustrative circuits for each circuit of the Outer Gateway. Shorter separations create potentially favourable windows for the <i>Icebreaker</i>; longer separations make a crossing less attractive. The dashed connector measures projected separation, not a navigable trajectory. Actual departures also depend on orbital velocities and gaps in the rubble streams. Orbital periods, distances and window thresholds are schematic.</p>
+              <noscript><p>Enable JavaScript to see the moving gateways.</p></noscript>
+            </figcaption>
+          </figure>
+        </details>
+        <script>
+        (() => {
+          const root = document.getElementById('gateway-orbits');
+          const outer = root.querySelector('[data-outer]'), inner = root.querySelector('[data-inner]');
+          const line = root.querySelector('[data-separation]'), status = root.querySelector('[data-window]');
+          const meter = root.querySelector('[data-distance]'), button = root.querySelector('[data-gateway-play]');
+          const tau = 2 * Math.PI, duration = 18000;
+          const point = (rx, ry, tilt, angle) => {
+            const a = tilt * Math.PI / 180, x = rx * Math.cos(angle), y = ry * Math.sin(angle);
+            return [136 + x * Math.cos(a) - y * Math.sin(a), 127 + x * Math.sin(a) + y * Math.cos(a)];
+          };
+          const positions = phase => [point(113,65,-32,tau*phase-.25),point(49,36,-18,tau*phase*3+2.55)];
+          const distance = ([a,b]) => Math.hypot(a[0]-b[0],a[1]-b[1]);
+          const samples = Array.from({length:720},(_,i)=>distance(positions(i/720)));
+          const min = Math.min(...samples), max = Math.max(...samples);
+          let elapsed = 0, last = null, frame = 0, visible = false;
+          let playing = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          function draw() {
+            const [a,b] = positions(elapsed/duration);
+            const d = Math.max(0,Math.min(1,(distance([a,b])-min)/(max-min)));
+            outer.setAttribute('transform','translate('+a.join(' ')+')');
+            inner.setAttribute('transform','translate('+b.join(' ')+')');
+            for(const [key,value] of Object.entries({x1:a[0],y1:a[1],x2:b[0],y2:b[1]})) line.setAttribute(key,value);
+            const band = d<.28 ? ['Favourable','#39734e'] : d<.64 ? ['Intermediate','#a36b23'] : ['Unfavourable','#a34c36'];
+            status.textContent = band[0];
+            line.setAttribute('stroke',band[1]);
+            meter.value=d;
+          }
+          function tick(now) {
+            if(last!==null) elapsed=(elapsed+Math.min(now-last,100))%duration;
+            last=now;draw();frame=requestAnimationFrame(tick);
+          }
+          function sync() {
+            button.textContent=playing?'Pause':'Play';
+            if(root.open && visible && playing && !document.hidden) {
+              if(!frame){last=null;frame=requestAnimationFrame(tick);}
+            } else {if(frame) cancelAnimationFrame(frame);frame=0;last=null;}
+          }
+          button.addEventListener('click',()=>{playing=!playing;sync();});
+          root.addEventListener('toggle',sync);
+          document.addEventListener('visibilitychange',sync);
+          if('IntersectionObserver' in window) {
+            new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();}).observe(root.querySelector('svg'));
+          } else {visible=true;}
+          draw();sync();
+        })();
+        </script>
+
       </section>
 
       <section id="fragment-paths">
