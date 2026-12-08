@@ -6,3 +6,5 @@
 .location-illustration { margin: 0; }
 .location-illustration img { display: block; width: 100%; height: auto; border-radius: 4px; }
 .location-illustration figcaption { margin-top: 10px; color: #acb6bb; font-size: .875rem; }
+
+.economy-transport h2{font-size:1.6rem;font-weight:500;line-height:1.25;margin:0 0 24px}.economy-transport h3{font-size:1.2rem;font-weight:500;line-height:1.4;margin:38px 0 18px}.economy-transport p,.economy-transport ol{max-width:65ch}.economy-transport p a,.economy-transport li a{text-decoration:underline;text-underline-offset:3px}.economy-transport figure{margin:24px 0}.economy-transport ol{padding-left:24px;color:#acb6bb}.economy-transport li{margin:12px 0}.economy-transport strong{color:#e5e8e8}.economy-transport details{margin-top:32px;border-top:1px solid #343b3e;padding-top:20px}.economy-transport summary{cursor:pointer}
