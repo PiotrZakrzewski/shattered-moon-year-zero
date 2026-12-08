@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="624" viewBox="0 0 900 624" role="img" aria-labelledby="title desc">
-<title id="title">Dione after the Second Shattering — proposed surface map</title>
-<desc id="desc">The Bright Side view shows the Almeida on the lip of an impact scar, the farm and prison on surviving building ground, the Tip beside disused pits and the fusion reactor across a fracture. The Dark Side view marks only the general area of the Charter Colony. Views are schematic and not to scale.</desc>
+<title id="title">Dione after the Second Shattering — surface map</title>
+<desc id="desc">The Bright Side view shows the Almeida on the lip of an impact scar, the farm and prison on surviving building ground, the Tip beside disused pits and the fusion reactor across a fracture. The working mass driver and ruined ladder anchor occupy the Bright Side shelf. The Dark Side view marks only the general area of the Charter Colony. Views are schematic and not to scale.</desc>
 <defs>
   <pattern id="gouge" width="39" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-22)">
     <path d="M1 6l12 -1 -4 2z M18 14l17 -2 -5 3z M-4 23l12 -2 -4 2z M29 26l8 -1 -3 2z" fill="#e8d6ac"/>
@@ -27,7 +27,7 @@
 </defs>
 <path fill="#e8d6ac" d="M0 0h900v624H0z"/>
 <g fill="#191a16">
-  <text class="folio" x="25" y="28">DIONE   /   PROPOSED SURFACE MAP</text>
+  <text class="folio" x="25" y="28">DIONE   /   SURFACE MAP</text>
   <text class="heading" x="24" y="72">After the Second Shattering</text>
   <path d="M25 84h850v2H25z"/>
   <text class="side" x="25" y="111">Bright Side</text><text class="side" x="628" y="111">Dark Side</text>
@@ -79,6 +79,23 @@
     <text class="tag" x="242" y="457">Vertical farm</text>
     <text class="tag" x="305" y="357">Prison complex</text>
     <text class="tag" x="486" y="266">Fusion complex</text>
+  </g>
+  <!-- Working launch track and the severed ladder's surface anchor. -->
+  <g fill="#191a16" stroke="#191a16" stroke-linejoin="bevel">
+    <path d="M77 416l120 17 M76 424l120 17" fill="none" stroke-width="3"/>
+    <path d="M99 416l-1 13 M121 419l-1 13 M143 422l-1 13 M165 425l-1 13 M187 428l-1 13" stroke-width="4"/>
+    <path d="M63 407l23 3 -2 17 -23 -3z"/><path d="M68 411l12 2 -1 8 -12 -2z" fill="#e8d6ac" stroke="none"/>
+    <path d="M91 343l9 -12 8 4 2 14z M112 350l7 -13 8 3 2 14z"/>
+    <path d="M101 333l-5 -12 9 -9 M122 339l8 -13 -3 -12" fill="none" stroke-width="2"/>
+  </g>
+  <g fill="#171914">
+    <text class="tag" x="43" y="375">Ladder anchor</text>
+    <text class="minor" x="43" y="392">Ruined in 2090</text>
+    <text class="tag" x="60" y="471">Mass driver</text>
+  </g>
+  <g class="digit">
+    <g transform="translate(58 420)"><use href="#marker"/><text y="5">7</text></g>
+    <g transform="translate(75 343)"><use href="#marker"/><text y="5">8</text></g>
   </g>
   <g class="digit">
     <g transform="translate(183 336)"><use href="#marker"/><text y="5">1</text></g>
