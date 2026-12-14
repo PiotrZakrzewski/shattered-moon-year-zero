@@ -4,16 +4,69 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A surface map of shattered Dione, from the wreck of USS Almeida to the independent Dark Side colony.">
-  <title>Maps — Shattered Moon Year Zero</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Surface map — Shattered Moon Year Zero</title>
+  <link rel="stylesheet" href="style.css?v=guide1">
   <link rel="stylesheet" href="surface-map.css">
+
+  <script defer src="guide.js"></script>
 </head>
 <body>
 <div class="layout">
-<aside><header><a class="brand" href="index.html">Shattered Moon Year Zero</a></header><nav aria-label="Sections"><a href="index.html">Introduction</a><a href="concept-art.html">Concept Art</a><a href="human-timeline.html">Timeline</a><a href="astronomy.html">Astronomy</a><a href="geography.html">Geography</a><a href="maps.html" aria-current="page">Maps</a><a href="locations.html">Locations</a><a href="society.html">Society</a><a href="economy.html">Economy</a><a href="technology-and-science.html">Technology and Science</a><a href="stories.html">Stories</a></nav></aside>
-<main class="surface-guide">
-  <h1>Maps</h1>
-  <h2>Dione’s surface after the Second Shattering</h2>
+<a class="skip" href="#content">Skip to content</a>
+<aside class="guide">
+  <div class="guide-bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 52 52" width="46" height="46" fill="currentColor" aria-hidden="true">
+        <path d="M37 9A19 19 0 0 0 8 31l11-3 5-10 5 1zM14 39a19 19 0 0 0 30-19l-10 4-5 10-5-1z"/>
+        <path d="m38 12 4 3-6 4-3-1zm-13 9 5 2-4 5-4-1zm-12 9 4 2-6 4zM43 6l4 2-5 2z"/>
+        <ellipse cx="26" cy="26" rx="28" ry="7" transform="rotate(-34 26 26)" fill="none" stroke="currentColor" stroke-width="1.25"/>
+      </svg>
+      <span>Shattered Moon<small>Year Zero</small></span>
+    </a>
+    <button class="find" type="button" aria-label="Find a topic" aria-haspopup="dialog" hidden>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+      <span>Find a topic</span><kbd>/</kbd>
+    </button>
+    <button type="button" class="menu" aria-controls="chapters" aria-expanded="false" hidden>Menu</button>
+  </div>
+  <nav id="chapters" aria-label="Guide">
+    <div><h2>Start here</h2>
+      <a href="index.html">Introduction</a>
+      <a href="human-timeline.html">Timeline</a>
+      <a href="concept-art.html">Concept art</a>
+    </div>
+    <div><h2>Atlas</h2>
+      <a href="locations.html">Places &amp; routes</a>
+      <a href="maps.html" aria-current="page">Surface map</a>
+    </div>
+    <div><h2>Environment</h2>
+      <a href="geography.html">Surface conditions</a>
+      <a href="astronomy.html">Debris &amp; orbits</a>
+    </div>
+    <div><h2>Life on Dione</h2>
+      <a href="society.html">Society &amp; belief</a>
+      <a href="economy.html">Economy &amp; transport</a>
+      <a href="technology-and-science.html">Power &amp; engines</a>
+    </div>
+  </nav>
+</aside>
+
+<main id="content" tabindex="-1" class="surface-guide">
+  
+<div class="eyebrow">Atlas</div>
+<h1>Surface map</h1>
+
+  <nav class="within" aria-label="On this page">
+  <a href="#surface-map">Map</a>
+  <a href="#almeida">Almeida</a>
+  <a href="#farm">Farm</a>
+  <a href="#tip">The Tip</a>
+  <a href="#prison">Prison</a>
+  <a href="#reactor">Reactor</a>
+  <a href="#dark-side">Charter Colony</a>
+  <a href="#mass-driver">Freight terminal</a>
+  <a href="#ladder-anchor">Ladder anchor</a>
+</nav>
   <p>There are only a handful of places on Dione where a foundation will hold. The old installations occupy most of them. Elsewhere the ice has fractured or the ground is still being dug out. The mining robots kept working through the Blackout. When USS <i>Almeida</i> struck Dione during the Second Shattering, the impact tore through some of the best building ground in the old colony.</p>
   <figure id="surface-map">
     <a class="map-link" href="dione-surface-map.svg?v=2" aria-label="Open the full-size surface map of Dione"><img src="dione-surface-map.svg?v=2" alt="On the Bright Side, the wreck sits at the end of the impact scar. The farm and prison occupy the surviving shelf, the Tip lies beside the mines, and a fracture separates the fusion complex. The ruined ladder anchor and working mass driver lie on the Bright Side. A second panel shows the approximate Dark Side settlement area." width="900" height="624"></a>
@@ -21,22 +74,26 @@
   </figure>
   <ol class="sites">
     <li id="almeida"><h2>Wreck of USS <i>Almeida</i></h2>
-      <p>Most of the crew died in battle or in the crash. The hull held together better than the ground it struck, and the survivors restored much of the ship. About 1,000 people now live aboard, among them US soldiers, European anti-AI refugees and colonists. It is the largest settlement on Dione or in its orbits, and probably the largest in the Saturn system.</p></li>
+      <p>Most of the crew died in battle or in the crash. The hull held together better than the ground it struck, and the survivors restored much of the ship. About 1,000 people now live aboard, among them US soldiers, European anti-AI refugees and colonists. It is the largest settlement on Dione or in its orbits, and probably the largest in the Saturn system. <a href="human-timeline.html#ce-2090">Read about the crash.</a></p></li>
     <li id="farm"><h2>Hydroponic vertical farm</h2>
-      <p>Built in the last years of abundance, the farm extends across a shelf of stable ground near the wreck. The <i>Almeida</i>’s thorium molten-salt reactor powers the lamps above its stacked growing beds. Food crops feed the Bright Side population, and fibre crops supply material for clothing.</p></li>
+      <p>Built in the last years of abundance, the farm extends across a shelf of stable ground near the wreck. The <i>Almeida</i>’s thorium molten-salt reactor powers the lamps above its stacked growing beds. Food crops feed the Bright Side population, and fibre crops supply material for <a href="economy.html#textile-scarcity">clothing</a>.</p></li>
     <li id="tip"><h2>The Tip</h2>
       <p>During the occupation, freighters from larger colonies unloaded industrial and household waste into worked-out ice pits. Bright Side prospectors now search those deposits for parts. <a href="locations.html#the-tip">The Tip</a> lies a short haul from the old water depot.</p></li>
     <li id="prison"><h2>Prison complex</h2>
       <p>Most of the people held here were political prisoners. They were freed after the Blackout and joined the Bright Side community. One small wing of the high-security prison still holds inmates. Other parts of the complex now house a hospital, a school and barracks converted into a hospice.</p></li>
     <li id="reactor"><h2>Deuterium–deuterium fusion complex</h2>
-      <p>The Second Shattering cut this enormous installation off from the population centres. The Overseer’s robots still run it. Its electricity powers the devices that maintain artificial gravity beneath much of Dione’s inhabited ground on both sides. <a href="technology-and-science.html#fusion-reactor">Technology and Science describes the reactor and its fuel supply.</a></p></li>
+      <p>The Second Shattering cut this enormous installation off from the population centres. The Overseer’s robots still run it. Its electricity powers the devices that maintain artificial gravity beneath much of Dione’s inhabited ground on both sides. <a href="technology-and-science.html#fusion-reactor">How the reactor turns ice into electricity.</a></p></li>
     <li id="dark-side"><h2>Dark Side Charter Colony</h2>
       <p>During the American occupation, many of Dione’s original colonists escaped to the Dark Side. With the Overseer’s help they established a second, fully independent Charter Colony. Bright Side visitors know little of life there. The few accounts of encounters describe pale skin, bodies cold to the touch, reddish eyes and people who seldom speak. Some Bright Siders say the settlers have merged with the AI and become cyborgs. Encounters have grown more hostile over time.</p></li>
     <li id="mass-driver"><h2>Mass driver and freight terminal</h2>
-      <p>The Bright Side’s freight terminal loads sealed containers onto an electromagnetic launch track on the surviving shelf. Tugs meet the cargo above the surface and carry it to the Inner Gateway. <a href="economy.html#mass-drivers">Economy follows the journey from loading to orbital delivery.</a></p></li>
+      <p>The Bright Side’s freight terminal loads sealed containers onto an electromagnetic launch track on the surviving shelf. Tugs meet the cargo above the surface and carry it to the Inner Gateway. <a href="economy.html#mass-drivers">Follow a shipment into orbit.</a></p></li>
     <li id="ladder-anchor"><h2>Ruined space-ladder anchor</h2>
-      <p>The old export ladder rose from the Saturn-facing surface. During the Second Shattering, debris severed its cables and the lower lengths fell back onto Dione. Its ruined anchor stands near the impact scar. <a href="economy.html#space-ladder">The ladder’s history is described in Economy.</a></p></li>
+      <p>The old export ladder rose from the Saturn-facing surface. During the Second Shattering, debris severed its cables and the lower lengths fell back onto Dione. Its ruined anchor stands near the impact scar. <a href="economy.html#space-ladder">How the ladder worked.</a></p></li>
   </ol>
+<footer class="related"><h2>Read next</h2>
+<a href="locations.html">Places &amp; routes</a>
+<a href="geography.html">Conditions on the surface</a>
+</footer>
 </main>
 </div>
 </body>

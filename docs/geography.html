@@ -4,16 +4,66 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Temperature, atmosphere, radiation, daylight and seasons on the largest remnant of Dione.">
-  <title>Geography — Shattered Moon Year Zero</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Surface conditions — Shattered Moon Year Zero</title>
+  <link rel="stylesheet" href="style.css?v=guide1">
   <link rel="stylesheet" href="geography.css?v=excavation">
   <script defer src="excavation.js"></script>
+
+  <script defer src="guide.js"></script>
 </head>
 <body>
 <div class="layout">
-<aside><header><a class="brand" href="index.html">Shattered Moon Year Zero</a></header><nav aria-label="Sections"><a href="index.html">Introduction</a><a href="concept-art.html">Concept Art</a><a href="human-timeline.html">Timeline</a><a href="astronomy.html">Astronomy</a><a href="geography.html" aria-current="page">Geography</a><a href="maps.html">Maps</a><a href="locations.html">Locations</a><a href="society.html">Society</a><a href="economy.html">Economy</a><a href="technology-and-science.html">Technology and Science</a><a href="stories.html">Stories</a></nav></aside>
-<main class="geography">
-  <h1>Geography</h1>
+<a class="skip" href="#content">Skip to content</a>
+<aside class="guide">
+  <div class="guide-bar">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 52 52" width="46" height="46" fill="currentColor" aria-hidden="true">
+        <path d="M37 9A19 19 0 0 0 8 31l11-3 5-10 5 1zM14 39a19 19 0 0 0 30-19l-10 4-5 10-5-1z"/>
+        <path d="m38 12 4 3-6 4-3-1zm-13 9 5 2-4 5-4-1zm-12 9 4 2-6 4zM43 6l4 2-5 2z"/>
+        <ellipse cx="26" cy="26" rx="28" ry="7" transform="rotate(-34 26 26)" fill="none" stroke="currentColor" stroke-width="1.25"/>
+      </svg>
+      <span>Shattered Moon<small>Year Zero</small></span>
+    </a>
+    <button class="find" type="button" aria-label="Find a topic" aria-haspopup="dialog" hidden>
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg>
+      <span>Find a topic</span><kbd>/</kbd>
+    </button>
+    <button type="button" class="menu" aria-controls="chapters" aria-expanded="false" hidden>Menu</button>
+  </div>
+  <nav id="chapters" aria-label="Guide">
+    <div><h2>Start here</h2>
+      <a href="index.html">Introduction</a>
+      <a href="human-timeline.html">Timeline</a>
+      <a href="concept-art.html">Concept art</a>
+    </div>
+    <div><h2>Atlas</h2>
+      <a href="locations.html">Places &amp; routes</a>
+      <a href="maps.html">Surface map</a>
+    </div>
+    <div><h2>Environment</h2>
+      <a href="geography.html" aria-current="page">Surface conditions</a>
+      <a href="astronomy.html">Debris &amp; orbits</a>
+    </div>
+    <div><h2>Life on Dione</h2>
+      <a href="society.html">Society &amp; belief</a>
+      <a href="economy.html">Economy &amp; transport</a>
+      <a href="technology-and-science.html">Power &amp; engines</a>
+    </div>
+  </nav>
+</aside>
+
+<main id="content" tabindex="-1" class="geography">
+  
+<div class="eyebrow">Environment</div>
+<h1>Surface conditions</h1>
+<nav class="within" aria-label="On this page">
+  <a href="#temperature">Temperature</a>
+  <a href="#atmosphere">Atmosphere</a>
+  <a href="#radiation">Radiation</a>
+  <a href="#daylight">Daylight</a>
+  <a href="#seasons">Seasons</a>
+</nav>
+
   <p>Stand on an open shelf of ice and the sky is black even at noon. Step down into an excavation and the Sun can disappear behind the rim for hours. Dione’s largest remnant kept roughly its original orbit and spin through both shatterings, with its equator still aligned with Saturn’s rings.</p>
 
   <section aria-labelledby="temperature">
@@ -113,7 +163,7 @@
     <p>Consider a worksite at 60° north with a clear, level horizon. At summer solstice the Sun stays up for about <strong>55 hours</strong> out of each 65.7-hour day. At winter solstice it barely clears the southern horizon and sets after about <strong>11 hours</strong>. A high pit wall could hide it for that entire winter day.</p>
   </section>
 
-  <p class="map-reference"><a href="maps.html#surface-map">See the surface map and its six sites</a></p>
+  <p class="map-reference"><a href="maps.html#surface-map">See the surface map and its installations</a></p>
   <details class="references"><summary>Sources and model assumptions</summary>
     <p>The observations and orbital data below describe intact Dione. The remnant’s retained spin and the two example ground temperatures are setting choices. The day lengths assume a level horizon and omit eclipses. The longest eclipse estimate uses a circular orbit and Saturn’s equatorial radius.</p>
     <ul>
@@ -124,6 +174,10 @@
       <li><a href="https://ssd.jpl.nasa.gov/sats/elem/sep.html">JPL · Dione’s orbit</a> and <a href="https://science.nasa.gov/saturn/facts/">NASA · Saturn’s dimensions, year and tilt</a></li>
     </ul>
   </details>
+<footer class="related"><h2>Read next</h2>
+<a href="maps.html">The surface map</a>
+<a href="astronomy.html">Debris &amp; orbits</a>
+</footer>
 </main>
 </div>
 <script>

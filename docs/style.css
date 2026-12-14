@@ -1,10 +1,156 @@
-*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#101315;color:#e5e8e8;font:17px/1.65 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:5px}a:focus-visible{outline:2px solid #9dbdbc;outline-offset:6px}.layout{max-width:1160px;margin:auto;padding:64px 32px;display:grid;grid-template-columns:240px 1fr;gap:80px}header{border-bottom:1px solid #343b3e;padding-bottom:24px;margin-bottom:28px}.brand{font-size:18px;font-weight:600;letter-spacing:.02em}nav{display:flex;flex-direction:column;gap:15px}nav a{font-size:15px;color:#aab4b8}nav a[aria-current=page]{color:#fff}main{padding-top:2px;min-height:65vh}h1{font-size:clamp(32px,5vw,52px);font-weight:450;line-height:1.15;letter-spacing:-.035em;margin:0 0 30px}p{color:#acb6bb;max-width:550px}.rule{height:1px;background:#343b3e;margin:32px 0}.sections{list-style:none;padding:0;max-width:580px}.sections li{border-bottom:1px solid #293034}.sections a{display:block;padding:18px 0}footer{margin-top:54px;color:#88959b;font-size:14px}@media(max-width:720px){.layout{display:block;padding:30px 24px}nav{flex-direction:row;flex-wrap:wrap;gap:12px 22px;margin-bottom:48px}header{margin-bottom:20px}main{min-height:45vh}h1{font-size:36px}}
-.front-page-illustration{display:block;width:100%;height:auto;margin:0 0 24px;border-radius:4px}
-
-.setting-introduction a { text-decoration: underline; text-underline-offset: 3px; }
-
-.location-illustration { margin: 0; }
-.location-illustration img { display: block; width: 100%; height: auto; border-radius: 4px; }
-.location-illustration figcaption { margin-top: 10px; color: #acb6bb; font-size: .875rem; }
-
+* { box-sizing: border-box }
+html {
+  color-scheme: dark;
+  --bg: #101518;
+  --rule: #324048;
+  --ink: #f4ebd8;
+  --ice: #9ed5e4;
+  --body: #c3ced1;
+  --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+  scroll-padding-top: 1.5rem;
+}
+body { margin: 0; background: var(--bg); color: #e5e8e8; font: 17px/1.65 system-ui, sans-serif }
+a { color: inherit; text-decoration: none }
+a:hover { text-decoration: underline; text-underline-offset: .24em }
+:focus-visible { outline: 2px solid var(--ice); outline-offset: 3px }
+a.skip { position: fixed; top: -10rem; z-index: 20; padding: 1rem; background: var(--bg) }
+a.skip:focus { top: 0 }
+.layout { max-width: 1220px; margin: auto; padding: 42px 36px 80px; display: grid; grid-template-columns: 248px minmax(0,1fr); gap: clamp(36px,5.5vw,84px) }
+main { min-width: 0 }
+main:focus { outline: none }
+main h1, .astronomy article h1 {
+  margin: 0 0 1.15rem; color: var(--ink); font: 400 clamp(2.6rem,4.7vw,4.1rem)/1.06 var(--serif);
+  letter-spacing: -.038em; text-wrap: balance;
+}
+p { color: var(--body); max-width: 66ch }
+main p a, main figcaption a, .plate-link { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: #70929d }
+main p a:hover, main figcaption a:hover, .plate-link:hover { color: var(--ice) }
+main > section > h2, .reading h2 { font: 400 2rem/1.2 var(--serif); color: var(--ink); margin: 2rem 0 1rem }
+.eyebrow, .guide h2, .related h2, .brand small, .finder label {
+  font: 600 .75rem/1.4 var(--mono); letter-spacing: .13em; text-transform: uppercase; color: var(--ice);
+}
+.eyebrow { margin: 0 0 .85rem }
+/* The chapter links remain in every HTML file for offline reading. */
+.guide {
+  position: sticky; top: 24px; align-self: start; max-height: calc(100dvh - 40px);
+  overflow-y: auto; scrollbar-width: thin; padding: 0 24px 8px 0; border-right: 1px solid var(--rule);
+}
+.brand { display: flex; gap: .65rem; align-items: center; font: 1.32rem/1.15 var(--serif); color: var(--ink); letter-spacing: -.02em }
+.brand:hover { text-decoration: none; color: white }
+.brand:focus-visible { outline-offset: -2px }
+.brand svg { color: var(--ice); flex-shrink: 0 }
+.brand small { display: block; font-size: .68rem; margin-top: .33rem; letter-spacing: .26em }
+.guide button, .finder button {
+  background: transparent; color: var(--body); font: 400 .93rem/1.3 system-ui,sans-serif;
+  border: 1px solid #42535d; border-radius: 4px; cursor: pointer; min-height: 42px;
+}
+.guide button:hover, .finder button:hover { color: white; border-color: var(--ice) }
+.guide button:focus-visible, #chapters a:focus-visible { outline-offset: -2px }
+.find:not([hidden]) { display: flex; align-items: center; gap: .6rem; padding: 0 12px; width: 100%; margin-top: 1.6rem }
+.find kbd { font: .8rem var(--mono); margin-left: auto; color: var(--ice); border: 1px solid var(--rule); padding: 2px 6px; border-radius: 3px }
+.menu { display: none }
+.guide h2 { margin: 1.55rem 0 .45rem; color: #94b5bf; font-size: .7rem }
+#chapters a {
+  display: block; padding: .45rem .8rem; color: var(--body); font-size: .96rem; line-height: 1.4;
+  border-left: 2px solid var(--rule);
+}
+#chapters a:hover, #chapters a[aria-current] { color: white; background: #1c2a30; border-color: var(--ice); text-decoration: none }
+#chapters a[aria-current] { font-weight: 580 }
+.within { display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; margin: 1.4rem 0; padding: .75rem 0; border-block: 1px solid var(--rule); font-size: .94rem; color: var(--ice) }
+.within a { padding-block: .2rem }
+.geography .within a { text-decoration: none }
+.geography .within a:hover { text-decoration: underline }
+.related { margin-top: 3.5rem; border-top: 1px solid var(--rule); display: grid; gap: .65rem }
+.related h2 { margin: 1.3rem 0 .2rem }
+.related a { width: fit-content }
+.related a::after, .reading a::after, .gallery figcaption a::after { content: ' →'; color: var(--ice) }
+.intro { font: 400 clamp(1.3rem,2vw,1.55rem)/1.42 var(--serif); color: #c5d5da; margin: 0 0 1.6rem; max-width: 47ch; text-wrap: pretty }
+.frontispiece { margin: 0 0 1.75rem }
+.front-page-illustration, .location-illustration img, .gallery img { display: block; width: 100%; height: auto; border-radius: 3px }
+.frontispiece figcaption, .location-illustration figcaption { margin-top: .55rem; color: #a4b7c1; font-size: .875rem }
+.location-illustration { margin: 0 }
+.opening p { font-size: 1.125rem; line-height: 1.7 }
+.reading { margin-top: 3rem }
+.reading a { display: grid; grid-template-columns: 2rem 1fr auto; align-items: baseline; gap: 1rem; border-top: 1px solid var(--rule); padding: 1.1rem 0; font: 1.5rem/1.3 var(--serif); color: var(--ink) }
+.reading span { font: .9rem var(--mono); color: var(--ice) }
+.reading small { display: block; margin-top: .25rem; font: .98rem/1.55 system-ui,sans-serif; color: var(--body) }
+.reading a:hover { text-decoration: none; color: var(--ice) }
+.directory, .gallery { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.5rem; margin: 2rem 0 }
+.directory { border-block: 1px solid var(--rule); padding: 1.4rem 0; grid-template-columns: 1fr 1.25fr }
+.directory h2 { margin: 0 0 .6rem; font: 1.5rem var(--serif); color: var(--ink) }
+.directory a { display: block; color: var(--ice); width: fit-content; padding: .28rem 0 }
+.gallery figure { margin: 0 }
+.gallery figure:first-child { grid-column: 1/-1 }
+.gallery figcaption { margin-top: .6rem; font: 1.32rem/1.35 var(--serif); color: var(--ink) }
+.gallery figcaption a { display: block; margin-top: .3rem; font: .96rem/1.4 system-ui,sans-serif; color: var(--ice); text-decoration: none }
+.gallery figcaption a:hover { text-decoration: underline }
+.gallery figure:target img { outline: 2px solid var(--ice); outline-offset: 3px }
+.finder {
+  width: min(94vw, 600px); padding: 0; margin: min(10dvh,90px) auto auto; max-height: 80dvh;
+  background: #172126; color: white; border: 1px solid #546a74; border-radius: 6px;
+}
+.finder[open] { display: flex; flex-direction: column }
+.finder::backdrop { background: #060c11cc }
+body:has(.finder[open]) { overflow: hidden }
+.finder form { padding: 1rem 1.2rem .7rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .75rem }
+.finder button { padding: 0 .75rem }
+.finder input { grid-column: 1/-1; width: 100%; background: var(--bg); border: 1px solid var(--rule); padding: .75rem; font: 1rem system-ui; color: white }
+.finder output { font-size: .88rem; color: var(--body); grid-column: 1/-1 }
+.results { overflow: auto; padding: 0 .4rem .4rem; overscroll-behavior: contain }
+.results a { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .1rem 1rem; padding: .65rem .85rem; border-top: 1px solid var(--rule); color: var(--ink); outline-offset: -2px }
+.results a:hover, .results a:focus { background: #253740; text-decoration: none }
+.results small { color: var(--ice) }
+@media (max-height: 760px) and (min-width: 861px) {
+  .guide h2 { margin-top: 1rem }
+  .find:not([hidden]) { margin-top: 1rem }
+  #chapters a { padding-block: .35rem }
+}
+@media (max-width: 1020px) {
+  .layout { padding: 32px 24px 60px; grid-template-columns: 221px minmax(0,1fr); gap: 32px }
+  .guide { padding-right: 16px }
+  .brand { font-size: 1.2rem }
+}
+@media (max-width: 860px) {
+  body .layout { display: block; padding: 0 clamp(16px,5vw,36px) 48px }
+  .guide { position: static; max-height: none; overflow: visible; padding: 0; border: 0; margin-bottom: 1.65rem }
+  .guide-bar { display: flex; align-items: center; gap: .55rem; padding: 14px 0; border-bottom: 1px solid var(--rule) }
+  .brand { margin-right: auto; gap: .45rem; font-size: 1.13rem }
+  .brand svg { width: 36px; height: 36px }
+  .brand small { font-size: .6rem; margin-top: .2rem }
+  .find:not([hidden]) { margin: 0; width: 42px; justify-content: center; padding: 0 }
+  .find span, .find kbd { display: none }
+  .menu:not([hidden]) { display: block; padding: 0 .65rem }
+  #chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.3rem }
+  .guide:has(.menu:not([hidden])[aria-expanded="false"]) #chapters { display: none }
+  #chapters a { padding: .65rem; font-size: .94rem }
+  main h1, .astronomy article h1 { font-size: clamp(2.4rem,8vw,3.55rem) }
+  html { scroll-padding-top: 5.5rem }
+  .guide:has(.menu:not([hidden])) {
+    position: sticky; z-index: 5; top: 0; background: var(--bg);
+    max-height: 85dvh; overflow-y: auto;
+  }
+  .guide .guide-bar { position: sticky; top: 0; background: var(--bg) }
+  .layout .chronology .jump { position: static }
+  .layout .chronology [id] { scroll-margin-top: 0 }
+}
+@media (max-width: 540px) {
+  .gallery, .directory { grid-template-columns: 1fr }
+  .directory a { padding-block: .48rem }
+  .reading a { gap: .35rem }
+  .opening p { font-size: 1.05rem }
+  .results small { width: 100% }
+  .within { gap: .4rem 1.1rem }
+}
+@media (max-width: 360px) {
+  .brand svg { display: none }
+  #chapters { gap: 0 .45rem }
+  #chapters a { font-size: .9rem; padding-inline: .4rem }
+}
 .economy-transport h2{font-size:1.6rem;font-weight:500;line-height:1.25;margin:0 0 24px}.economy-transport h3{font-size:1.2rem;font-weight:500;line-height:1.4;margin:38px 0 18px}.economy-transport p,.economy-transport ol{max-width:65ch}.economy-transport p a,.economy-transport li a{text-decoration:underline;text-underline-offset:3px}.economy-transport figure{margin:24px 0}.economy-transport ol{padding-left:24px;color:#acb6bb}.economy-transport li{margin:12px 0}.economy-transport strong{color:#e5e8e8}.economy-transport details{margin-top:32px;border-top:1px solid #343b3e;padding-top:20px}.economy-transport summary{cursor:pointer}
+
+@media (max-width: 420px) {
+  main { overflow-wrap: anywhere }
+  .exhibit select { max-width: 100% }
+  .astronomy .flight-plate figcaption { flex-wrap: wrap }
+}
